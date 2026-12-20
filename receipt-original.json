@@ -1,0 +1,19 @@
+{
+  "amount": "25.00",
+  "from_account": "98e09ca6-7723-40c5-a875-6a75ce4df791",
+  "ledger": [
+    {
+      "account_id": "f59ac6e8-a5e0-4e85-ae25-d6736d2ab769",
+      "amount": "25.00",
+      "direction": "CREDIT"
+    },
+    {
+      "account_id": "98e09ca6-7723-40c5-a875-6a75ce4df791",
+      "amount": "25.00",
+      "direction": "DEBIT"
+    }
+  ],
+  "run_id": "CWFB-NESKE-RUN01",
+  "to_account": "f59ac6e8-a5e0-4e85-ae25-d6736d2ab769",
+  "transfer_id": "6c79aff4-5930-4c3a-a78a-bdad21ee88ff"
+}
