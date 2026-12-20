@@ -1,0 +1,7 @@
+                job_id                |  status  | worker_id | attempts |          lease_until          
+--------------------------------------+----------+-----------+----------+-------------------------------
+ 956ccebe-52f2-40b6-bb28-408460f4f05b | RUNNING  | worker-1  |        1 | 2026-12-20 21:41:51.542321+00
+ 78733aad-a681-4dff-92c1-20723c60b5df | VERIFIED | worker-1  |        1 | 
+ c8e0817d-487f-4828-b9fc-edb427a1435c | VERIFIED | worker-1  |        1 | 
+(3 rows)
+

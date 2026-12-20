@@ -1,0 +1,4 @@
+backup-worker-2-1  | 2026-12-20 21:28:10,753 INFO starting worker=worker-2 run=CWFB-NESKE-RUN01
+backup-worker-2-1  | 2026-12-20 21:31:25,334 INFO starting worker=worker-2 run=CWFB-NESKE-RUN01
+backup-worker-2-1  | 2026-12-20 21:41:43,538 INFO starting worker=worker-2 run=CWFB-NESKE-RUN01
+backup-worker-2-1  | 2026-12-20 21:42:02,893 INFO backup verified file=c4c2578f-3c65-4dae-83c6-1add27b10c95 attempts=2
