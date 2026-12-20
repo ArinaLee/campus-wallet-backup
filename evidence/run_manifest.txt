@@ -1,0 +1,13 @@
+Student: Li Arina
+RUN_ID: CWFB-NESKE-RUN01
+Repository: https://github.com/ArinaLee/campus-wallet-backup
+Final commit: 28484c8
+Tag: final-release (endterm tag: endterm)
+Host: Windows, RAM 16 GB, Docker <версия из docker --version>
+MinIO endpoint: http://localhost:9000, bucket cwfb-neske-2026
+Integration tests: 6 passed (B7)
+Worker recovery: attempts=2, VERIFIED by worker-2 (B5)
+DB failure: one node down OK; two nodes down writes blocked; recovered (B6)
+Load results: C=1: 1.69 req/s, median 591.67 ms, p95 1016.29 ms, errors 0; C=5: 3.66 req/s, median 1012.83 ms, p95 2634.30 ms, errors 0; C=10: 3.44 req/s, median 2503.09 ms, p95 5010.48 ms, errors 0
+Limitations: single laptop, one MinIO node, no TLS, demo credentials
+Deployment: clean clone of final-release, compose project campus-wallet-backup, smoke tests passed, redeploy kept data
