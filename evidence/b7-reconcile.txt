@@ -1,0 +1,9 @@
+      run_id      | total_balance | accounts 
+------------------+---------------+----------
+ CWFB-NESKE-RUN01 |       1200.00 |        5
+(1 row)
+
+ transfer_id 
+-------------
+(0 rows)
+
